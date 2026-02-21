@@ -1,0 +1,58 @@
+first_name,last_name,email,password,gender,birth_date,company_name,comment,tax_exempt,manager_vendor,account_status,newsletter,customer_role,Customer_Created
+Pawan,Pandey,pawan_pandey310@gmail.com,yJIEmHM3,Male,03-29-1998,HCL,Random comment for user Pawan Pandey,TRUE,1,TRUE,['Test store 2'],['Registered'],Not Created
+Priyanka,Sharma,priyanka_sharma854@gmail.com,kz1ua02K,Female,12-26-1989,TCS,Random comment for user Priyanka Sharma,FALSE,2,FALSE,['Test store 2'],"['Registered', 'Forum Moderators']",Not Created
+Pawan,Singh,pawan_singh145@gmail.com,nID4LoIp,Male,05-19-1984,TCS,Random comment for user Pawan Singh,FALSE,1,FALSE,['Test store 2'],['Guests'],Not Created
+Pawan,Pandey,pawan_pandey479@gmail.com,9zduZtbL,Male,07-05-1978,HCL,Random comment for user Pawan Pandey,TRUE,2,TRUE,['Test store 2'],"['Registered', 'Vendors']",Not Created
+Pawan,Sharma,pawan_sharma951@gmail.com,qR713WeZ,Male,09-13-1974,HCL,Random comment for user Pawan Sharma,FALSE,2,TRUE,['Your store name'],"['Registered', 'Administrators', 'Forum Moderators', 'Vendors']",Not Created
+Priyanka,Pandey,priyanka_pandey133@gmail.com,g0svMGMr,Female,04-01-2001,Wipro,Random comment for user Priyanka Pandey,FALSE,2,TRUE,['Test store 2'],"['Registered', 'Administrators']",Not Created
+Arun,Yadav,arun_yadav304@gmail.com,TT92vXcd,Male,07-09-2001,Wipro,Random comment for user Arun Yadav,FALSE,2,TRUE,['Test store 2'],"['Registered', 'Forum Moderators']",Not Created
+Priyanka,Sharma,priyanka_sharma327@gmail.com,o2raC6fL,Female,11-25-1988,Walmart,Random comment for user Priyanka Sharma,FALSE,2,TRUE,['Test store 2'],"['Registered', 'Vendors']",Not Created
+Arun,Yadav,arun_yadav542@gmail.com,YQuUIv9Y,Male,05-23-1997,Wipro,Random comment for user Arun Yadav,FALSE,1,TRUE,['Your store name'],"['Registered', 'Vendors']",Not Created
+Pawan,Pandey,pawan_pandey354@gmail.com,SKPMEdsh,Male,10-05-1971,Walmart,Random comment for user Pawan Pandey,TRUE,1,FALSE,['Test store 2'],['Registered'],Not Created
+Rupa,Sharma,rupa_sharma347@gmail.com,kDJhSENe,Female,01-09-1984,Walmart,Random comment for user Rupa Sharma,FALSE,1,TRUE,['Test store 2'],"['Registered', 'Vendors']",Not Created
+Priyanka,Pandey,priyanka_pandey850@gmail.com,EbbUMQ09,Female,01-07-1985,TCS,Random comment for user Priyanka Pandey,TRUE,2,TRUE,['Test store 2'],"['Registered', 'Forum Moderators']",Not Created
+Rupa,Singh,rupa_singh488@gmail.com,ZkokGxLB,Female,11-02-1982,Wipro,Random comment for user Rupa Singh,TRUE,1,FALSE,['Test store 2'],"['Registered', 'Administrators', 'Forum Moderators', 'Vendors']",Not Created
+Arun,Singh,arun_singh822@gmail.com,TDnyUv3z,Male,01-05-2008,Wipro,Random comment for user Arun Singh,TRUE,2,FALSE,['Your store name'],['Registered'],Not Created
+Rupa,Pandey,rupa_pandey957@gmail.com,2TG6gnqF,Female,10-05-1987,HCL,Random comment for user Rupa Pandey,TRUE,2,TRUE,['Test store 2'],['Registered'],Not Created
+Rupa,Singh,rupa_singh149@gmail.com,WIglLqVj,Female,06-27-1983,Wipro,Random comment for user Rupa Singh,TRUE,1,FALSE,['Your store name'],"['Registered', 'Administrators']",Not Created
+Priyanka,Singh,priyanka_singh701@gmail.com,wnmnufXl,Female,11-08-1987,HCL,Random comment for user Priyanka Singh,FALSE,2,FALSE,['Test store 2'],"['Registered', 'Administrators']",Not Created
+Pawan,Singh,pawan_singh313@gmail.com,xyPT7VR1,Male,10-16-1977,HCL,Random comment for user Pawan Singh,TRUE,1,FALSE,['Test store 2'],"['Registered', 'Administrators']",Not Created
+Pawan,Sharma,pawan_sharma525@gmail.com,ji6qjdXw,Male,05-31-1987,Walmart,Random comment for user Pawan Sharma,TRUE,2,FALSE,['Test store 2'],"['Registered', 'Administrators', 'Forum Moderators']",Not Created
+Priyanka,Yadav,priyanka_yadav439@gmail.com,Xse7r1Z6,Female,05-12-1982,Wipro,Random comment for user Priyanka Yadav,TRUE,1,FALSE,['Your store name'],['Guests'],Not Created
+Rupa,Singh,rupa_singh981@gmail.com,POJrAgI7,Female,09-22-1985,Wipro,Random comment for user Rupa Singh,TRUE,1,TRUE,['Your store name'],"['Registered', 'Forum Moderators']",Not Created
+Priyanka,Pandey,priyanka_pandey487@gmail.com,yuIxKFIe,Female,08-31-1983,TCS,Random comment for user Priyanka Pandey,TRUE,2,FALSE,['Your store name'],"['Registered', 'Forum Moderators']",Not Created
+Priyanka,Pandey,priyanka_pandey793@gmail.com,NwwoZooV,Female,05-29-1991,Walmart,Random comment for user Priyanka Pandey,TRUE,1,TRUE,['Test store 2'],"['Registered', 'Administrators']",Not Created
+Priyanka,Sharma,priyanka_sharma361@gmail.com,7JKrFjbu,Female,02-04-1977,TCS,Random comment for user Priyanka Sharma,TRUE,1,TRUE,['Your store name'],"['Registered', 'Administrators', 'Forum Moderators', 'Vendors']",Not Created
+Rupa,Pandey,rupa_pandey412@gmail.com,6b3pArnV,Female,09-18-1995,TCS,Random comment for user Rupa Pandey,TRUE,2,TRUE,['Your store name'],"['Registered', 'Administrators']",Not Created
+Priyanka,Pandey,priyanka_pandey529@gmail.com,5wd5Zwwa,Female,03-02-1978,Walmart,Random comment for user Priyanka Pandey,FALSE,2,TRUE,['Test store 2'],['Guests'],Created
+Rupa,Pandey,rupa_pandey383@gmail.com,DopeM6Ze,Female,05-10-1992,HCL,Random comment for user Rupa Pandey,TRUE,2,FALSE,['Your store name'],['Registered'],Created
+Priyanka,Pandey,priyanka_pandey708@gmail.com,nI3PzYkb,Female,02-08-2005,Wipro,Random comment for user Priyanka Pandey,FALSE,2,FALSE,['Test store 2'],['Registered'],Created
+Pawan,Yadav,pawan_yadav754@gmail.com,YK7I1Ya9,Male,03-14-1966,HCL,Random comment for user Pawan Yadav,TRUE,1,FALSE,['Your store name'],['Guests'],Created
+Arun,Pandey,arun_pandey250@gmail.com,ANwcJEfT,Male,04-07-1964,Walmart,Random comment for user Arun Pandey,FALSE,2,TRUE,['Your store name'],['Guests'],Created
+Arun,Pandey,arun_pandey363@gmail.com,ryUvAR5z,Male,09-06-2004,TCS,Random comment for user Arun Pandey,TRUE,1,TRUE,['Your store name'],['Registered'],Created
+Rupa,Pandey,rupa_pandey786@gmail.com,fbqkuRLQ,Female,03-11-1986,Walmart,Random comment for user Rupa Pandey,TRUE,2,TRUE,['Test store 2'],['Registered'],Created
+Priyanka,Sharma,priyanka_sharma353@gmail.com,mjHXt4Ct,Female,06-20-1974,Wipro,Random comment for user Priyanka Sharma,TRUE,1,TRUE,['Your store name'],['Registered'],Created
+Arun,Sharma,arun_sharma954@gmail.com,yWHebrv3,Male,10-12-1989,HCL,Random comment for user Arun Sharma,FALSE,2,TRUE,['Test store 2'],['Guests'],Created
+Priyanka,Yadav,priyanka_yadav404@gmail.com,UcrTqpjz,Female,07-19-1983,Wipro,Random comment for user Priyanka Yadav,TRUE,1,TRUE,['Test store 2'],['Guests'],Created
+Pawan,Sharma,pawan_sharma377@gmail.com,Oh76XltV,Male,03-24-1985,HCL,Random comment for user Pawan Sharma,FALSE,2,TRUE,['Your store name'],['Guests'],Created
+Arun,Pandey,arun_pandey918@gmail.com,f6yxkg3k,Male,01-17-1999,Wipro,Random comment for user Arun Pandey,FALSE,2,FALSE,['Your store name'],['Guests'],Created
+Arun,Pandey,arun_pandey247@gmail.com,H22tJGPq,Male,07-10-1968,Wipro,Random comment for user Arun Pandey,FALSE,2,TRUE,['Your store name'],['Guests'],Created
+Arun,Sharma,arun_sharma164@gmail.com,NWsHfos4,Male,10-03-1966,HCL,Random comment for user Arun Sharma,TRUE,2,TRUE,['Your store name'],['Registered'],Created
+Pawan,Yadav,pawan_yadav485@gmail.com,eZ01MGiO,Male,09-08-1966,Wipro,Random comment for user Pawan Yadav,TRUE,1,TRUE,['Your store name'],['Registered'],Created
+Pawan,Yadav,pawan_yadav220@gmail.com,3Lw7LDfq,Male,07-09-1983,HCL,Random comment for user Pawan Yadav,TRUE,1,TRUE,['Test store 2'],['Guests'],Created
+Pawan,Sharma,pawan_sharma816@gmail.com,ZlmHbRoX,Male,08-24-1968,Walmart,Random comment for user Pawan Sharma,TRUE,2,TRUE,['Your store name'],['Guests'],Created
+Pawan,Yadav,pawan_yadav622@gmail.com,xA5pcO4D,Male,11-10-2002,Wipro,Random comment for user Pawan Yadav,FALSE,1,TRUE,['Your store name'],['Registered'],Created
+Rupa,Singh,rupa_singh803@gmail.com,sxabM0jc,Female,06-04-1982,Wipro,Random comment for user Rupa Singh,FALSE,2,FALSE,['Test store 2'],['Guests'],Created
+Arun,Yadav,arun_yadav852@gmail.com,7eIb3j3k,Male,04-06-2002,HCL,Random comment for user Arun Yadav,FALSE,1,FALSE,['Test store 2'],['Guests'],Created
+Pawan,Singh,pawan_singh803@gmail.com,77FNqZZH,Male,02-08-1992,TCS,Random comment for user Pawan Singh,FALSE,1,FALSE,['Your store name'],['Registered'],Created
+Priyanka,Pandey,priyanka_pandey311@gmail.com,1XnTwZcW,Female,07-10-1986,HCL,Random comment for user Priyanka Pandey,FALSE,1,TRUE,['Your store name'],['Registered'],Created
+Arun,Singh,arun_singh868@gmail.com,zd2aXcho,Male,04-22-2005,HCL,Random comment for user Arun Singh,FALSE,1,TRUE,['Test store 2'],['Guests'],Created
+Pawan,Yadav,pawan_yadav128@gmail.com,iI1R2qCw,Male,01-20-1983,Walmart,Random comment for user Pawan Yadav,TRUE,2,FALSE,['Your store name'],['Registered'],Created
+Pawan,Singh,pawan_singh677@gmail.com,akoMf656,Male,05-15-2000,HCL,Random comment for user Pawan Singh,FALSE,2,TRUE,['Your store name'],['Guests'],Created
+Priyanka,Pandey,priyanka_pandey977@gmail.com,NVrSE0bT,Female,08-26-1987,TCS,Random comment for user Priyanka Pandey,TRUE,1,FALSE,['Test store 2'],['Registered'],Created
+Priyanka,Sharma,priyanka_sharma235@gmail.com,MlJE798U,Female,09-28-1966,Walmart,Random comment for user Priyanka Sharma,FALSE,1,FALSE,['Your store name'],['Registered'],Created
+Pawan,Singh,pawan_singh673@gmail.com,42p63dyH,Male,02-07-1976,Walmart,Random comment for user Pawan Singh,FALSE,1,TRUE,['Your store name'],['Registered'],Created
+Priyanka,Sharma,priyanka_sharma879@gmail.com,VK7VyARd,Female,05-04-1977,HCL,Random comment for user Priyanka Sharma,TRUE,1,TRUE,['Your store name'],['Guests'],Created
+Priyanka,Singh,priyanka_singh377@gmail.com,zEhvSLLY,Female,09-27-1995,HCL,Random comment for user Priyanka Singh,FALSE,1,TRUE,['Your store name'],"['Registered', 'Administrators']",Created
+Arun,Singh,arun_singh428@gmail.com,zC5fD6A0,Male,09-15-1982,Wipro,Random comment for user Arun Singh,FALSE,1,TRUE,['Your store name'],"['Registered', 'Administrators', 'Forum Moderators']",Created
+Priyanka,Sharma,priyanka_sharma801@gmail.com,zugkdNUv,Female,06-12-1966,Wipro,Random comment for user Priyanka Sharma,TRUE,2,TRUE,['Test store 2'],['Registered'],Created
